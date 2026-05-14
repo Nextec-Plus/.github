@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="https://via.placeholder.com/500x200/e33522/ffffff?text=NEXTEC" alt="Nextec" width="500">
-</p>
+</p> -->
 
 <h2 align="center">Arquitectos de Ecosistemas Digitales Eficientes</h2>
 
@@ -8,11 +8,11 @@
   <em>Transformamos la complejidad operativa en ventaja competitiva a través de arquitecturas que escalan con inteligencia, ejecutan con precisión y protegen lo que importa.</em>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://nextec.com">Website</a> •
   <a href="mailto:contacto@nextec.com">Contacto</a> •
   <a href="https://linkedin.com/company/nextec">LinkedIn</a>
-</p>
+</p> -->
 
 ---
 
