@@ -118,5 +118,5 @@ Nuestro stack refleja un compromiso con los estándares abiertos de la industria
 ---
 
 <p align="center">
-  <sub>TECNOLOGÍA CON PROPÓSITO &nbsp;|&nbsp; Nextec &copy; 2025 &nbsp;|&nbsp; Venezuela & LATAM</sub>
+  <sub>TECNOLOGÍA CON PROPÓSITO &nbsp;|&nbsp; Nextec &copy; 2026 &nbsp;|&nbsp; Venezuela & LATAM</sub>
 </p>
